@@ -1,0 +1,5 @@
+# Spawning AI / TDM Opt-Out Declaration for https://muktadirhq.github.io/
+# Copyright (c) 2026 Muktadir Haque Sarker (MuktadirHQ). All Rights Reserved.
+
+User-Agent: *
+Disallow: /

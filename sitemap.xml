@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://muktadirhq.github.io/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://muktadirhq.github.io/assets/og-image.png</image:loc>
+      <image:title>Muktadir Haque Sarker (MuktadirHQ) — Backend Python Developer</image:title>
+      <image:caption>Official portfolio of Muktadir Haque Sarker (MuktadirHQ / muktadirhq), Backend Python Developer in Dhaka, Bangladesh.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://muktadirhq.github.io/assets/Muktadir_Haque_Sarker_CV.pdf</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>
